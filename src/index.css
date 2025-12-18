@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+body{
+  overflow-x:hidden;
+}
+
+:root {
+  --black-main: #0F0F0F;   /* Background utama */
+  --gold-main:  #C9A44C;   /* Aksen / CTA */
+  --white-main: #FFFFFF;  /* Teks utama */
+  --gray-soft:  #F5F5F5;  /* Section ringan */
+  --gray-text:  #B5B5B5;  /* Teks sekunder */
+}
